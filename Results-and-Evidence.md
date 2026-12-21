@@ -1,4 +1,4 @@
-**English** · [Español (México)](Resultados-y-Evidencia)
+**English** · [Español (México)](Resultados-y-Evidencia.md)
 
 # Results and Evidence
 
@@ -36,4 +36,4 @@ The [browser suite](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main
 
 For the methods and limits, see the [case study](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/case-study.md) and [68-requirement matrix](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/matriz-trazabilidad.md). A live deployment would still need operator feedback, independent grading and monitoring of latency and costs.
 
-[Next · Try It Yourself →](Try-It-Yourself)
+[Next · Try It Yourself →](Try-It-Yourself.md)

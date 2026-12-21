@@ -1,4 +1,4 @@
-[English](Watch-the-Demos) · **Español (México)**
+[English](Watch-the-Demos.md) · **Español (México)**
 
 # Ver las demos
 
@@ -10,7 +10,7 @@ Las **23 vistas operativas** están integradas en `src/main/resources/` (`53fc46
 2. Compara el detalle de un pedido con la pantalla de un pedido ajeno. Explora los estados de trabajo, cancelación y reconexión.
 3. Abre el [concepto de voz](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/frontend-mockups/v2/concepto-voz.html). Es un diseño futuro sin micrófono, audio ni backend.
 
-El [catálogo estático](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/frontend-mockups/README.es.md) usa respuestas de ejemplo y bloquea el envío de formularios. Las maquetas anteriores de `v1/` se conservan en el historial de Git. Para cambiar de idioma en un chat real, consulta [Pruébalo tú mismo](Pruebalo-Tu-Mismo).
+El [catálogo estático](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/frontend-mockups/README.es.md) usa respuestas de ejemplo y bloquea el envío de formularios. Las maquetas anteriores de `v1/` se conservan en el historial de Git. Para cambiar de idioma en un chat real, consulta [Pruébalo tú mismo](Pruebalo-Tu-Mismo.md).
 
 ## Ver los videos históricos · `v1.3.0`
 
@@ -23,4 +23,4 @@ El [catálogo estático](https://github.com/bigfito/wellmart-rag-elevenlabs/blob
 
 Para seguir el recorrido paso a paso, abre el [diagrama interactivo de arquitectura](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/wellmart-roc-architecture.html) en tu navegador local.
 
-[Siguiente · Seguridad, privacidad y confianza →](Seguridad-Privacidad-y-Confianza)
+[Siguiente · Seguridad, privacidad y confianza →](Seguridad-Privacidad-y-Confianza.md)

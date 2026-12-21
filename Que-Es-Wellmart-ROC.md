@@ -1,4 +1,4 @@
-[English](What-Is-Wellmart-ROC) · **Español (México)**
+[English](What-Is-Wellmart-ROC.md) · **Español (México)**
 
 # ¿Qué es Wellmart ROC?
 
@@ -9,7 +9,7 @@
 ## Qué puede comprobar el operador
 
 1. **¿Qué fecha cuenta?** Abre el pasaje citado en el Hilo de Evidencia. Cada idioma cuenta con 87 preguntas frecuentes y 227 secciones de 55 políticas. El copiloto usa fuentes vigentes en el idioma seleccionado.
-2. **¿Cuándo llegó este pedido?** Identifica al cliente y revisa el registro de entrega. La aplicación limita las consultas privadas a ese cliente. Para una pregunta general sobre políticas no hace falta identificarlo.
+2. **¿Cuándo llegó este pedido?** Identifica al cliente y revisa el registro de entrega. La aplicación limita las consultas privadas a ese cliente. También debes identificarlo antes de conectar al agente para preguntas generales sobre políticas.
 3. **¿Qué pasa si el cliente cambia al inglés?** Selecciona `EN`. Se conservan la conversación y el cliente. Los mensajes anteriores mantienen su redacción original y las respuestas nuevas usan fuentes en inglés.
 4. **¿El turno puede usar voz?** Sí. El operador puede iniciar una sesión bilingüe de ElevenAgents o dictar con **Escuchar**, corregir la transcripción en **Revisar** y **Leer la respuesta** verificada mientras el Hilo de Evidencia sigue cada frase.
 
@@ -23,4 +23,4 @@ Adolfo Orozco mantuvo los registros comerciales en **PostgreSQL** con vistas de 
 
 [Leer las decisiones de diseño](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/operacion-y-decisiones.es.md)
 
-[Siguiente · Cómo funciona →](Como-Funciona)
+[Siguiente · Cómo funciona →](Como-Funciona.md)

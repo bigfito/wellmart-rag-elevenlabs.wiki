@@ -1,4 +1,4 @@
-**English** · [Español (México)](Preguntas-Frecuentes-y-Glosario)
+**English** · [Español (México)](Preguntas-Frecuentes-y-Glosario.md)
 
 # FAQ and Glossary
 
@@ -22,7 +22,7 @@ The mockups, local sign-in, catalog, orders and local search need no paid AI cal
 
 **What does 30/30 mean?**
 
-It is the historical `v1.3.0` score for `RF-41`, including 9/9 critical cases. The run, reassessment and separate conversation cost USD 6.057800 in model usage. For current coverage (257 or 278 browser cases, including M9), see [Results and Evidence](Results-and-Evidence).
+It is the historical `v1.3.0` score for `RF-41`, including 9/9 critical cases. The run, reassessment and separate conversation cost USD 6.057800 in model usage. For current coverage (257 or 278 browser cases, including M9), see [Results and Evidence](Results-and-Evidence.md).
 
 **Why two databases?**
 
@@ -53,4 +53,4 @@ No. The Custom LLM streams the same verified copilot sentences. `RF-08` still ch
 | sessionToken | An opaque voice-session value. Order lookup uses it instead of a free customer id from the model. |
 | Keyterms | Public catalog words sent to Scribe. They contain 0 PII. |
 
-← [Back to the wiki home](Home)
+← [Back to the wiki home](Home.md)

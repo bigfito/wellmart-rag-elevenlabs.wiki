@@ -1,4 +1,4 @@
-[English](FAQ-and-Glossary) · **Español (México)**
+[English](FAQ-and-Glossary.md) · **Español (México)**
 
 # Preguntas frecuentes y glosario
 
@@ -22,7 +22,7 @@ Las maquetas, el acceso local, los catálogos, los pedidos y la búsqueda local 
 
 **¿Qué significa 30/30?**
 
-Es el resultado histórico de `RF-41` en `v1.3.0`, incluidos 9/9 casos críticos. La ejecución, el rejuicio y la conversación separada costaron 6.057800 USD en consumo del modelo. Para la cobertura actual (257 o 278 casos de navegador, incluido M9), consulta [Resultados y evidencia](Resultados-y-Evidencia).
+Es el resultado histórico de `RF-41` en `v1.3.0`, incluidos 9/9 casos críticos. La ejecución, el rejuicio y la conversación separada costaron 6.057800 USD en consumo del modelo. Para la cobertura actual (257 o 278 casos de navegador, incluido M9), consulta [Resultados y evidencia](Resultados-y-Evidencia.md).
 
 **¿Por qué dos bases de datos?**
 
@@ -53,4 +53,4 @@ No. El Custom LLM transmite las mismas frases verificadas del copiloto. `RF-08` 
 | sessionToken | Valor opaco de la sesión de voz. La consulta de pedidos lo usa en lugar de un identificador libre de cliente enviado por el modelo. |
 | Keyterms | Palabras públicas del catálogo enviadas a Scribe. No llevan PII. |
 
-← [Volver al inicio](Inicio)
+← [Volver al inicio](Inicio.md)

@@ -1,4 +1,4 @@
-[English](Results-and-Evidence) · **Español (México)**
+[English](Results-and-Evidence.md) · **Español (México)**
 
 # Resultados y evidencia
 
@@ -36,4 +36,4 @@ La [suite de navegador](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/
 
 Consulta los métodos y límites en el [caso de estudio](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/case-study.es.md) y la [matriz de 68 requerimientos](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/matriz-trazabilidad.es.md). Un despliegue real aún requeriría opiniones de operadores, evaluación independiente y seguimiento de latencia y costos.
 
-[Siguiente · Pruébalo tú mismo →](Pruebalo-Tu-Mismo)
+[Siguiente · Pruébalo tú mismo →](Pruebalo-Tu-Mismo.md)

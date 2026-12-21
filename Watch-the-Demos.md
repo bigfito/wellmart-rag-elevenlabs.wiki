@@ -1,4 +1,4 @@
-**English** · [Español (México)](Ver-las-Demos)
+**English** · [Español (México)](Ver-las-Demos.md)
 
 # Watch the Demos
 
@@ -10,7 +10,7 @@ The **23 operational views** are integrated in `src/main/resources/` (`53fc465`)
 2. Compare an order detail view with the screen for another customer's order. Explore the working, canceled and reconnecting states.
 3. Open the [voice concept](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/frontend-mockups/v2/concepto-voz.html). It is a future design with no microphone, audio or backend.
 
-The [static catalog](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/frontend-mockups/README.md) uses sample answers and stops form submissions. The old `v1/` mockups remain in Git history. To switch languages in a live chat, follow [Try It Yourself](Try-It-Yourself).
+The [static catalog](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/frontend-mockups/README.md) uses sample answers and stops form submissions. The old `v1/` mockups remain in Git history. To switch languages in a live chat, follow [Try It Yourself](Try-It-Yourself.md).
 
 ## Watch the historical videos · `v1.3.0`
 
@@ -23,4 +23,4 @@ The [static catalog](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/mai
 
 For a step-by-step map, open the [interactive architecture diagram](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/wellmart-roc-architecture.html) locally in a browser.
 
-[Next · Safety, Privacy, and Trust →](Safety-Privacy-and-Trust)
+[Next · Safety, Privacy, and Trust →](Safety-Privacy-and-Trust.md)
