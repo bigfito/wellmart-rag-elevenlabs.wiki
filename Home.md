@@ -1,1 +1,27 @@
-Welcome to the wellmart-rag-elevenlabs wiki!
+**English** · [Español (México)](Inicio)
+
+# Wellmart ROC · Project guide
+
+**Wellmart ROC** (*Retail Operations Copilot*) helps support staff answer questions like “Can I still return this order?” The operator can open the policy passage, check the delivery date and decide what to tell the customer.
+
+Wellmart Care Stores is fictional. Adolfo Orozco built this academic portfolio project with **synthetic customers, orders and conversations**.
+
+## Choose your path
+
+| I want to… | Start here |
+|---|---|
+| Understand the return example | [What Is Wellmart ROC?](What-Is-Wellmart-ROC) |
+| Follow a question from search to citation | [How It Works](How-It-Works) |
+| Explore v2 screens or watch the historical videos | [Watch the Demos](Watch-the-Demos) |
+| Check who can see an order or save a preference | [Safety, Privacy, and Trust](Safety-Privacy-and-Trust) |
+| Compare current tests with the original evaluation | [Results and Evidence](Results-and-Evidence) |
+| Run the app or the browser tests | [Try It Yourself](Try-It-Yourself) |
+| Check costs or look up a term | [FAQ and Glossary](FAQ-and-Glossary) |
+
+## What you can try today
+
+On `main` (`170db20`), the app includes **23 operational v2 views**. Switch between Spanish and English during a conversation and open the **Evidence Thread** to check a citation. The [real-browser suite](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/e2e-agent/README.md) covers 249 cases without the model or 269 in full mode.
+
+**Historical benchmark · `v1.3.0`** — `RF-41` passed **30/30** questions, including **9/9** critical cases, with zero outdated citations. Model usage for the evaluation, reassessment and separate conversation cost USD 6.06, excluding hosting.
+
+[Example of a cited return policy](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/guided-demo/img/demo-01-plazo-politica.png) · [Case study](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/case-study.md) · [Technical guide](https://github.com/bigfito/wellmart-rag-elevenlabs/blob/main/docs/guia-tecnica.md)
